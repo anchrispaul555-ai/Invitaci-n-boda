@@ -1,0 +1,6 @@
+{
+  "name": "Invitación de Boda",
+  "description": "Una landing page elegante e interactiva para invitación 'Save the Date' de Chris & Silvy, que presenta un sobre interactivo, personalización de invitados mediante parámetros de URL y redirección fluida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
